@@ -114,7 +114,8 @@
           };
           gui = {
             enable = true;
-            cosmic.enable = true;
+            # change this to get cosmic alongside gnome, in GDM
+            cosmic.enable = false;
           };
           extraHomeModules = [];
         };
