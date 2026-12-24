@@ -30,6 +30,9 @@
           "text/xml" = ["org.gnome.TextEditor.desktop"];
           "application/xml" = ["org.gnome.TextEditor.desktop"];
 
+          # Pinned so COSMIC Files (if COSMIC is installed) doesn't take over folders
+          "inode/directory" = ["org.gnome.Nautilus.desktop"];
+
           # When chromium is added, it seems to hijack associations even though it's not added as default
           "text/html" = ["firefox.desktop"];
           "x-scheme-handler/http" = ["firefox.desktop"];

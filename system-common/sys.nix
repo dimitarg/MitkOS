@@ -11,6 +11,7 @@
     modules/gaming.nix
     modules/guest-user/sys.nix
     modules/gui/sys.nix
+    modules/cosmic.nix
   ];
 
   # Use latest stable kernel

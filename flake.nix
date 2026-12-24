@@ -114,6 +114,7 @@
           };
           gui = {
             enable = true;
+            cosmic.enable = true;
           };
           extraHomeModules = [];
         };
@@ -159,6 +160,7 @@
           };
           gui = {
             enable = true;
+            cosmic.enable = false;
           };
           extraHomeModules = [];
         };
