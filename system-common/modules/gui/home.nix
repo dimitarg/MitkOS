@@ -52,7 +52,7 @@
       pkgs.discord
 
       # dev
-      pkgs.jetbrains.idea
+      pkgs.intellij-idea
       pkgs.bruno
 
       # non-work
